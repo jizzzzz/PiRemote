@@ -35,11 +35,23 @@ The full protocol spec is in `docs/PiLink-Windows-spec.md` in the Windows source
 ## 🚀 Quick start
 
 1. **Windows:** download and run [`PiRemote-Setup-3.1.0.exe`](https://github.com/jizzzzz/PiRemote/releases/download/v3.1.0/PiRemote-Setup-3.1.0.exe).
-2. **Raspberry Pi:** restore the Pi source (below) and follow the `README.md` in the `pilink` repo. It installs `~/.local/bin/pilink` and the `pilink.service` user unit.
+2. **Raspberry Pi:** install the Pi daemon from
+   [jizzzzz/pilink](https://github.com/jizzzzz/pilink):
+
+   ```sh
+   git clone https://github.com/jizzzzz/pilink && cd pilink && ./install.sh
+   ```
+
+   Or follow that repo's `README.md`. It installs `~/.local/bin/pilink` and the `pilink.service`
+   user unit.
 
 ## 📦 Downloads
 
 All files are on the [v3.1.0 release page](https://github.com/jizzzzz/PiRemote/releases/tag/v3.1.0).
+
+Source is browsable at [jizzzzz/pi-remote-windows](https://github.com/jizzzzz/pi-remote-windows)
+and [jizzzzz/pilink](https://github.com/jizzzzz/pilink); the bundles below are frozen v3.1.0
+snapshots kept for offline builds and SHA256 verification.
 
 | File | Description |
 | --- | --- |
@@ -50,12 +62,14 @@ All files are on the [v3.1.0 release page](https://github.com/jizzzzz/PiRemote/r
 
 ## 🛠 Build from source
 
-Restore the git bundles:
+Clone the repos:
 
 ```sh
-git clone pi-remote-windows-3.1.0.bundle pi-remote-windows
-git clone pilink-pi-0d58e6a.bundle pilink
+git clone https://github.com/jizzzzz/pi-remote-windows
+git clone https://github.com/jizzzzz/pilink
 ```
+
+The release bundles are the exact v3.1.0 snapshots; the repos above track current `main`.
 
 Build the Windows app (needs VS 2022 Build Tools):
 
