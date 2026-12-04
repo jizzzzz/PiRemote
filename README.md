@@ -57,8 +57,8 @@ snapshots kept for offline builds and SHA256 verification.
 | --- | --- |
 | `PiRemote-Setup-3.1.0.exe` | Windows installer (per user, no admin) |
 | `PiRemote-3.1.0-both-sides.zip` | Everything: installer, both source bundles and this README |
-| `pi-remote-windows-3.1.0.bundle` | Windows app source (HEAD `d796c9f`, tag `v3.1.0`) |
-| `pilink-pi-0d58e6a.bundle` | Pi-side source (main `0d58e6a`) |
+| `pi-remote-windows-3.1.0.bundle` | Windows app source, frozen at v3.1.0 (bundle HEAD `d796c9f`) |
+| `pilink-pi-0d58e6a.bundle` | Pi-side source, frozen snapshot (bundle HEAD `0d58e6a`) |
 
 ## 🛠 Build from source
 
