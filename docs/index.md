@@ -2,6 +2,9 @@
 title: Pi Remote
 description: Control a Raspberry Pi from Windows (keyboard, mouse, gestures, clipboard text and files) over an encrypted connection. Free Windows installer, no admin needed.
 ---
+<script type="application/ld+json">
+{"@context":"https://schema.org","@type":"SoftwareApplication","name":"Pi Remote","softwareVersion":"3.1.0","datePublished":"2026-12-04","applicationCategory":"UtilitiesApplication","operatingSystem":"Windows, Raspberry Pi OS","description":"Control a Raspberry Pi from a Windows PC: keyboard, mouse, gestures, clipboard text and files over an encrypted connection.","downloadUrl":"https://github.com/jizzzzz/PiRemote/releases/latest","codeRepository":"https://github.com/jizzzzz/PiRemote","license":"https://opensource.org/licenses/MIT","offers":{"@type":"Offer","price":"0","priceCurrency":"USD"},"author":{"@type":"Person","name":"jizzzzz","url":"https://github.com/jizzzzz"}}
+</script>
 <div align="center">
 
 # 🍓 Pi Remote

@@ -1,1 +1,9 @@
 theme: jekyll-theme-cayman
+title: Pi Remote
+description: Control a Raspberry Pi from Windows (keyboard, mouse, gestures, clipboard text and files) over an encrypted connection.
+url: https://jizzzzz.github.io
+baseurl: /PiRemote
+plugins:
+  - jekyll-sitemap
+  - jekyll-seo-tag
+include: [llms.txt]

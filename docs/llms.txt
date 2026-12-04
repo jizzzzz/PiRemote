@@ -1,0 +1,14 @@
+# Pi Remote
+
+> Pi Remote lets you control a Raspberry Pi from a Windows PC: keyboard, mouse, gestures, clipboard text and file transfer, over an encrypted protocol called PiLink (UDP and TCP port 4260). It is free and MIT licensed. Current version: 3.1.0 (released 2026-12-04).
+
+- Windows side: tray app (PiLink.exe) with a per-user installer. No admin rights needed.
+- Raspberry Pi side: `pilink` daemon, CLI, tray icon, settings window and panel button. Installs to ~/pilink and runs as the `pilink.service` systemd user unit.
+- It is not a remote desktop: it forwards the PC's input devices and clipboard to the Pi, and you watch the Pi's own screen.
+
+## Links
+
+- [GitHub repository](https://github.com/jizzzzz/PiRemote): README, license, issues and discussions
+- [Latest release](https://github.com/jizzzzz/PiRemote/releases/latest): installer, source bundles and SHA256 checksums
+- [Windows installer](https://github.com/jizzzzz/PiRemote/releases/download/v3.1.0/PiRemote-Setup-3.1.0.exe)
+- [Website](https://jizzzzz.github.io/PiRemote/)
