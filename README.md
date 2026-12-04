@@ -30,7 +30,7 @@ Pi Remote has two parts that talk to each other over **PiLink**, its own encrypt
 - **Encrypted UDP 4260:** keyboard, mouse, gestures and control
 - **Encrypted TCP 4260:** long copied text and file transfers
 
-The full protocol spec is in `docs/PiLink-Windows-spec.md` in the Windows source bundle.
+The full protocol spec is in `docs/PiLink-Windows-spec.md` in the [Windows source repo](https://github.com/jizzzzz/pi-remote-windows).
 
 ## 🚀 Quick start
 
