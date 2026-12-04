@@ -29,20 +29,47 @@ Pi Remote has two parts that talk to each other over **PiLink**, its own encrypt
 
 | Side | What you get |
 | --- | --- |
-| 🪟 **Windows** | Tray app (`PiLink.exe`) and a per-user installer. **No admin rights needed.** |
-| 🍓 **Raspberry Pi** | `pilink` daemon, CLI, tray icon, settings window and panel button. Installs to `~/pilink`. |
+| 🪟 **Windows** | Tray app and a per-user installer. **No admin rights needed.** |
+| 🍓 **Raspberry Pi** | `pilink` daemon, CLI, tray icon, settings window and panel button. Installs to `~/.local/share/pilink`. |
 
 **How PiLink works**
 
 - **Encrypted UDP 4260:** keyboard, mouse, gestures and control
 - **Encrypted TCP 4260:** long copied text and file transfers
 
-The full protocol spec is in `docs/PiLink-Windows-spec.md` in the Windows source bundle.
+The full protocol spec is in
+[`docs/PiLink-Windows-spec.md`](https://github.com/jizzzzz/pi-remote-windows/blob/main/docs/PiLink-Windows-spec.md)
+in the [Windows source repo](https://github.com/jizzzzz/pi-remote-windows); the Pi side's copy is
+[`docs/PROTOCOL.md`](https://github.com/jizzzzz/pilink/blob/main/docs/PROTOCOL.md).
+
+## 💡 Why Pi Remote
+
+- **One encrypted link.** Discovery, pairing, input, clipboard and files all travel over PiLink on
+  UDP/TCP 4260 — no HTTP port, no token, no SSH setup.
+- **The real desktop, not a second session.** Input is injected into the Pi's own desktop through
+  the kernel's uinput, so you watch the Pi's own screen: there is no VNC or RDP session to open.
+- **No admin, no fixed IP.** The Windows installer is per-user (no administrator rights), and the
+  Pi is found by key-based discovery, so its address can change at any time.
+
+## 🧭 Learn more
+
+- [Comparison](comparison.md) — how Pi Remote compares with keyboard-sharing, remote-desktop and
+  file-transfer tools
+- [Wayland and X11](wayland.md) — what changes between display servers, and how to install
+  `wl-clipboard`
+- [FAQ and troubleshooting](faq.md) — ports, pairing, received files, logs, uninstall and checksums
 
 ## 🚀 Quick start
 
 1. **Windows:** download and run [`PiRemote-Setup-3.1.0.exe`](https://github.com/jizzzzz/PiRemote/releases/download/v3.1.0/PiRemote-Setup-3.1.0.exe).
-2. **Raspberry Pi:** restore the Pi source (below) and follow the `README.md` in the `pilink` repo. It installs `~/.local/bin/pilink` and the `pilink.service` user unit.
+2. **Raspberry Pi:** clone the [pilink repo](https://github.com/jizzzzz/pilink) and run its installer:
+
+   ```sh
+   git clone https://github.com/jizzzzz/pilink && cd pilink && ./install.sh
+   ```
+
+   It installs `~/.local/bin/pilink` and the `pilink.service` user unit; see its
+   [`README.md`](https://github.com/jizzzzz/pilink/blob/main/README.md) for options such as `--deps`.
 
 ## 📦 Downloads
 
@@ -57,11 +84,11 @@ All files are on the [v3.1.0 release page](https://github.com/jizzzzz/PiRemote/r
 
 ## 🛠 Build from source
 
-Restore the git bundles:
+Clone the two repositories:
 
 ```sh
-git clone pi-remote-windows-3.1.0.bundle pi-remote-windows
-git clone pilink-pi-0d58e6a.bundle pilink
+git clone https://github.com/jizzzzz/pi-remote-windows
+git clone https://github.com/jizzzzz/pilink
 ```
 
 Build the Windows app (needs VS 2022 Build Tools):
@@ -69,6 +96,12 @@ Build the Windows app (needs VS 2022 Build Tools):
 ```powershell
 .\build.ps1
 ```
+
+Install the Pi side with `./install.sh` (add `--deps` to install missing packages).
+
+> The `.bundle` files on the release page are frozen v3.1.0 snapshots of those repos (the Windows
+> bundle at tag `v3.1.0`, the Pi bundle at a pinned commit), kept so the release can be rebuilt
+> exactly. The GitHub repositories may have moved on since.
 
 ## 🔐 Verify your download (SHA256)
 
