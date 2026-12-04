@@ -6,6 +6,7 @@
 
 [![Release](https://img.shields.io/github/v/release/jizzzzz/PiRemote?style=flat-square&color=c51a4a)](https://github.com/jizzzzz/PiRemote/releases/latest)
 [![Downloads](https://img.shields.io/github/downloads/jizzzzz/PiRemote/total?style=flat-square)](https://github.com/jizzzzz/PiRemote/releases)
+[![License: MIT](https://img.shields.io/badge/License-MIT-yellow?style=flat-square)](LICENSE)
 ![Windows](https://img.shields.io/badge/Windows-0078D4?style=flat-square&logo=windows&logoColor=white)
 ![Raspberry Pi](https://img.shields.io/badge/Raspberry%20Pi-C51A4A?style=flat-square&logo=raspberrypi&logoColor=white)
 
@@ -71,6 +72,14 @@ dbec73e1a0ad06c59f13d4f9a4b6141ac3a85601af9307b4e28ad8eda03963f1  pilink-pi-0d58
 ```
 
 Check on Windows with `Get-FileHash <file>`. On Linux, use `sha256sum <file>`.
+
+## 💬 Feedback
+
+Found a bug or have an idea? [Open an issue](https://github.com/jizzzzz/PiRemote/issues/new/choose) or start a [discussion](https://github.com/jizzzzz/PiRemote/discussions). If Pi Remote is useful to you, a ⭐ helps other people find it.
+
+## 📄 License
+
+[MIT](LICENSE) © 2026 jizzzzz
 
 ---
 

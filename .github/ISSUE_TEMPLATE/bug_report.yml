@@ -1,0 +1,21 @@
+name: 🐞 Bug report
+description: Something in Pi Remote doesn't work
+labels: [bug]
+body:
+  - type: input
+    id: version
+    attributes: {label: Pi Remote version, placeholder: "3.1.0"}
+    validations: {required: true}
+  - type: input
+    id: windows
+    attributes: {label: Windows version, placeholder: "Windows 11 23H2"}
+  - type: input
+    id: pi
+    attributes: {label: Raspberry Pi model and OS, placeholder: "Pi 5, Raspberry Pi OS Bookworm"}
+  - type: textarea
+    id: what
+    attributes: {label: What happened?, description: What you did, what you expected, and what happened instead.}
+    validations: {required: true}
+  - type: textarea
+    id: logs
+    attributes: {label: Logs, description: "Output of `journalctl --user -u pilink -n 50` on the Pi, if you have it.", render: text}
