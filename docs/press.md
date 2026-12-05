@@ -51,6 +51,8 @@ rather than its address, so no fixed IP is required.
   and posts.
 - [How it works diagram](https://jizzzzz.github.io/PiRemote/assets/how-it-works.svg) — SVG of the
   Windows tray app, the PiLink connection and the `pilink` receiver on the Pi.
+- [How it works diagram, PNG](https://jizzzzz.github.io/PiRemote/assets/how-it-works.png) —
+  the same diagram as a 2400x1120 PNG for sites that do not accept SVG uploads.
 
 ## 🔗 Links
 
