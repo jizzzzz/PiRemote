@@ -115,7 +115,7 @@ Check on Windows with `Get-FileHash <file>`. On Linux, use `sha256sum <file>`.
 
 ## 💬 Feedback
 
-Found a bug or have an idea? [Open an issue](https://github.com/jizzzzz/PiRemote/issues/new/choose) or start a [discussion](https://github.com/jizzzzz/PiRemote/discussions). If Pi Remote is useful to you, a ⭐ helps other people find it.
+Found a bug or have an idea? [Open an issue](https://github.com/jizzzzz/PiRemote/issues/new/choose) or start a [discussion](https://github.com/jizzzzz/PiRemote/discussions). Feedback is welcome either way.
 
 ## 📄 License
 
