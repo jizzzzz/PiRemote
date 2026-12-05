@@ -27,6 +27,10 @@ description: Control a Raspberry Pi from Windows (keyboard, mouse, gestures, cli
 
 Pi Remote has two parts that talk to each other over **PiLink**, its own encrypted protocol:
 
+![How Pi Remote works: a Windows tray app sends keyboard, mouse, clipboard and files over one encrypted PiLink connection to a pilink service on the Raspberry Pi, which injects them into the Pi's own desktop](assets/how-it-works.svg)
+
+*A Windows tray app sends keyboard, mouse, clipboard text and files over one encrypted PiLink connection; a pilink service on the Pi injects them into the Pi's own desktop.*
+
 | Side | What you get |
 | --- | --- |
 | 🪟 **Windows** | Tray app and a per-user installer. **No admin rights needed.** |

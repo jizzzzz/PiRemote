@@ -1,0 +1,78 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="560" viewBox="0 0 1200 560" role="img" aria-labelledby="diagram-title diagram-desc" font-family="DejaVu Sans, Arial, sans-serif">
+  <title id="diagram-title">How Pi Remote works</title>
+  <desc id="diagram-desc">A Windows tray app sends keyboard, mouse, clipboard text and files over one encrypted PiLink connection to a pilink user service on the Raspberry Pi, which injects them through /dev/uinput into the Pi's own desktop session.</desc>
+
+  <defs>
+    <pattern id="grid" width="40" height="40" patternUnits="userSpaceOnUse">
+      <path d="M 40 0 L 0 0 0 40" fill="none" stroke="#1b2230" stroke-width="1"/>
+    </pattern>
+  </defs>
+
+  <rect width="1200" height="560" fill="#0d1117"/>
+  <rect width="1200" height="560" fill="url(#grid)" opacity="0.5"/>
+  <rect x="0" y="0" width="6" height="560" fill="#c51a4a"/>
+
+  <text x="600" y="56" text-anchor="middle" font-size="30" font-weight="700" fill="#f0f6fc">How Pi Remote works</text>
+  <text x="600" y="84" text-anchor="middle" font-size="15" fill="#8b949e">Windows to Raspberry Pi over one encrypted link</text>
+
+  <!-- Windows PC panel -->
+  <rect x="48" y="112" width="352" height="336" rx="14" fill="#161b22" stroke="#30363d" stroke-width="1.5"/>
+  <circle cx="72" cy="144" r="5" fill="#c51a4a"/>
+  <text x="86" y="152" font-size="24" font-weight="700" fill="#f0f6fc">Windows PC</text>
+  <text x="72" y="180" font-size="14" fill="#8b949e">Pi Remote tray app</text>
+  <line x1="72" y1="196" x2="376" y2="196" stroke="#30363d" stroke-width="1"/>
+
+  <rect x="72" y="210" width="304" height="44" rx="8" fill="#0d1117" stroke="#30363d" stroke-width="1"/>
+  <circle cx="92" cy="232" r="3.5" fill="#c51a4a"/>
+  <text x="106" y="238" font-size="16" fill="#f0f6fc">Tray app</text>
+
+  <rect x="72" y="264" width="304" height="44" rx="8" fill="#0d1117" stroke="#30363d" stroke-width="1"/>
+  <circle cx="92" cy="286" r="3.5" fill="#c51a4a"/>
+  <text x="106" y="292" font-size="16" fill="#f0f6fc">Keyboard &#183; mouse / touchpad</text>
+
+  <rect x="72" y="318" width="304" height="44" rx="8" fill="#0d1117" stroke="#30363d" stroke-width="1"/>
+  <circle cx="92" cy="340" r="3.5" fill="#c51a4a"/>
+  <text x="106" y="346" font-size="16" fill="#f0f6fc">Clipboard (text only)</text>
+
+  <rect x="72" y="372" width="304" height="44" rx="8" fill="#0d1117" stroke="#30363d" stroke-width="1"/>
+  <circle cx="92" cy="394" r="3.5" fill="#c51a4a"/>
+  <text x="106" y="400" font-size="16" fill="#f0f6fc">File drag &amp; drop</text>
+
+  <!-- PiLink link -->
+  <rect x="452" y="160" width="296" height="104" rx="14" fill="#0d1117" stroke="#c51a4a" stroke-width="1.5"/>
+  <text x="600" y="199" text-anchor="middle" font-size="28" font-weight="700" fill="#f0f6fc">PiLink</text>
+  <text x="600" y="225" text-anchor="middle" font-size="13.5" fill="#8b949e">encrypted &#183; UDP/TCP 4260</text>
+  <text x="600" y="245" text-anchor="middle" font-size="13.5" fill="#8b949e">key-based pairing</text>
+
+  <line x1="424" y1="304" x2="764" y2="304" stroke="#c51a4a" stroke-width="2.5"/>
+  <polygon points="764,295 780,304 764,313" fill="#c51a4a"/>
+  <line x1="776" y1="360" x2="436" y2="360" stroke="#c51a4a" stroke-width="2.5"/>
+  <polygon points="436,351 420,360 436,369" fill="#c51a4a"/>
+
+  <!-- Raspberry Pi panel -->
+  <rect x="800" y="112" width="352" height="336" rx="14" fill="#161b22" stroke="#30363d" stroke-width="1.5"/>
+  <circle cx="824" cy="144" r="5" fill="#2ea043"/>
+  <text x="838" y="152" font-size="24" font-weight="700" fill="#f0f6fc">Raspberry Pi</text>
+  <text x="824" y="180" font-size="14" fill="#8b949e">Linux with /dev/uinput</text>
+  <line x1="824" y1="196" x2="1128" y2="196" stroke="#30363d" stroke-width="1"/>
+
+  <rect x="824" y="208" width="304" height="48" rx="8" fill="#0d1117" stroke="#30363d" stroke-width="1"/>
+  <text x="976" y="238" text-anchor="middle" font-size="16" fill="#f0f6fc">pilink user service</text>
+
+  <line x1="976" y1="256" x2="976" y2="268" stroke="#2ea043" stroke-width="2"/>
+  <polygon points="968,268 984,268 976,278" fill="#2ea043"/>
+
+  <rect x="824" y="282" width="304" height="48" rx="8" fill="#0d1117" stroke="#30363d" stroke-width="1"/>
+  <text x="976" y="312" text-anchor="middle" font-size="16" fill="#f0f6fc">/dev/uinput</text>
+
+  <line x1="976" y1="330" x2="976" y2="342" stroke="#2ea043" stroke-width="2"/>
+  <polygon points="968,342 984,342 976,352" fill="#2ea043"/>
+
+  <rect x="824" y="356" width="304" height="60" rx="8" fill="#0d1117" stroke="#30363d" stroke-width="1"/>
+  <text x="976" y="380" text-anchor="middle" font-size="16" fill="#f0f6fc">the Pi's own desktop session</text>
+  <text x="976" y="399" text-anchor="middle" font-size="12.5" fill="#8b949e">the one already on the display</text>
+
+  <line x1="48" y1="472" x2="1152" y2="472" stroke="#30363d" stroke-width="1"/>
+  <text x="600" y="508" text-anchor="middle" font-size="16" fill="#8b949e">No VNC or RDP &#183; no second session &#183; no fixed IP &#183; no admin on Windows</text>
+</svg>
