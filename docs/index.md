@@ -62,6 +62,7 @@ in the [Windows source repo](https://github.com/jizzzzz/pi-remote-windows); the 
 - [Wayland and X11](wayland.md) — what changes between display servers, and how to install
   `wl-clipboard`
 - [FAQ and troubleshooting](faq.md) — ports, pairing, received files, logs, uninstall and checksums
+- [Press kit](press.md) — key facts, assets and wording guidance for writing about Pi Remote
 
 ## 🚀 Quick start
 

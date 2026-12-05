@@ -27,7 +27,7 @@ Pi Remote has two parts that talk to each other over **PiLink**, its own encrypt
 | Side | What you get |
 | --- | --- |
 | 🪟 **Windows** | Tray app (`PiLink.exe`) and a per-user installer. **No admin rights needed.** |
-| 🍓 **Raspberry Pi** | `pilink` daemon, CLI, tray icon, settings window and panel button. Installs to `~/pilink`. |
+| 🍓 **Raspberry Pi** | `pilink` daemon, CLI, tray icon, settings window and panel button. Installs to `~/.local/share/pilink`. |
 
 **How PiLink works**
 
@@ -94,6 +94,8 @@ Check on Windows with `Get-FileHash <file>`. On Linux, use `sha256sum <file>`.
 ## 💬 Feedback
 
 Found a bug or have an idea? [Open an issue](https://github.com/jizzzzz/PiRemote/issues/new/choose) or start a [discussion](https://github.com/jizzzzz/PiRemote/discussions). Feedback is welcome either way.
+
+Writing about Pi Remote? The [press kit](https://jizzzzz.github.io/PiRemote/press.html) has key facts, assets and wording guidance.
 
 ## 📄 License
 
