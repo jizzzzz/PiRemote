@@ -16,6 +16,10 @@
 
 ---
 
+![Animation: the pointer leaves the Windows PC's screen, continues on the Raspberry Pi, and typing goes to the Pi's terminal](docs/assets/demo.gif)
+
+*Illustration of how sharing works, not a screen recording.*
+
 ## ✨ What it does
 
 Pi Remote has two parts that talk to each other over **PiLink**, its own encrypted protocol:
