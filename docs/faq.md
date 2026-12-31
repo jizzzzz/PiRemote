@@ -102,7 +102,7 @@ Windows client is Pi Remote.
 
 Each release file has a SHA256 checksum in the
 [SHA256 block on the home page](index.md) and on the
-[v3.1.0 release page](https://github.com/jizzzzz/PiRemote/releases/tag/v3.1.0). Compare it with
+[release page](https://github.com/jizzzzz/PiRemote/releases) for that version. Compare it with
 `Get-FileHash <file>` on Windows or `sha256sum <file>` on Linux.
 
 ### Where do I ask a question or report a bug?

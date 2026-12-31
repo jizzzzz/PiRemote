@@ -3,7 +3,7 @@ title: Pi Remote
 description: Control a Raspberry Pi from Windows (keyboard, mouse, gestures, clipboard text and files) over an encrypted connection. Free Windows installer, no admin needed.
 ---
 <script type="application/ld+json">
-{"@context":"https://schema.org","@type":"SoftwareApplication","name":"Pi Remote","softwareVersion":"3.1.0","datePublished":"2026-12-04","applicationCategory":"UtilitiesApplication","operatingSystem":"Windows, Raspberry Pi OS","description":"Control a Raspberry Pi from a Windows PC: keyboard, mouse, gestures, clipboard text and files over an encrypted connection.","downloadUrl":"https://github.com/jizzzzz/PiRemote/releases/latest","codeRepository":"https://github.com/jizzzzz/PiRemote","license":"https://opensource.org/licenses/MIT","offers":{"@type":"Offer","price":"0","priceCurrency":"USD"},"author":{"@type":"Person","name":"jizzzzz","url":"https://github.com/jizzzzz"}}
+{"@context":"https://schema.org","@type":"SoftwareApplication","name":"Pi Remote","softwareVersion":"3.1.1","datePublished":"2026-12-31","applicationCategory":"UtilitiesApplication","operatingSystem":"Windows, Raspberry Pi OS","description":"Control a Raspberry Pi from a Windows PC: keyboard, mouse, gestures, clipboard text and files over an encrypted connection.","downloadUrl":"https://github.com/jizzzzz/PiRemote/releases/latest","codeRepository":"https://github.com/jizzzzz/PiRemote","license":"https://opensource.org/licenses/MIT","offers":{"@type":"Offer","price":"0","priceCurrency":"USD"},"author":{"@type":"Person","name":"jizzzzz","url":"https://github.com/jizzzzz"}}
 </script>
 <div align="center">
 
@@ -17,7 +17,7 @@ description: Control a Raspberry Pi from Windows (keyboard, mouse, gestures, cli
 ![Windows](https://img.shields.io/badge/Windows-0078D4?style=flat-square&logo=windows&logoColor=white)
 ![Raspberry Pi](https://img.shields.io/badge/Raspberry%20Pi-C51A4A?style=flat-square&logo=raspberrypi&logoColor=white)
 
-**[⬇ Download PiRemote-Setup-3.1.0.exe](https://github.com/jizzzzz/PiRemote/releases/download/v3.1.0/PiRemote-Setup-3.1.0.exe)**
+**[⬇ Download PiRemote-Setup-3.1.1.exe](https://github.com/jizzzzz/PiRemote/releases/download/v3.1.1/PiRemote-Setup-3.1.1.exe)**
 
 </div>
 
@@ -66,7 +66,7 @@ in the [Windows source repo](https://github.com/jizzzzz/pi-remote-windows); the 
 
 ## 🚀 Quick start
 
-1. **Windows:** download and run [`PiRemote-Setup-3.1.0.exe`](https://github.com/jizzzzz/PiRemote/releases/download/v3.1.0/PiRemote-Setup-3.1.0.exe).
+1. **Windows:** download and run [`PiRemote-Setup-3.1.1.exe`](https://github.com/jizzzzz/PiRemote/releases/download/v3.1.1/PiRemote-Setup-3.1.1.exe).
 2. **Raspberry Pi:** clone the [pilink repo](https://github.com/jizzzzz/pilink) and run its installer:
 
    ```sh
@@ -78,12 +78,13 @@ in the [Windows source repo](https://github.com/jizzzzz/pi-remote-windows); the 
 
 ## 📦 Downloads
 
-All files are on the [v3.1.0 release page](https://github.com/jizzzzz/PiRemote/releases/tag/v3.1.0).
+The Windows installer is on the [v3.1.1 release page](https://github.com/jizzzzz/PiRemote/releases/tag/v3.1.1). The zip and source
+bundles are on the [v3.1.0 release page](https://github.com/jizzzzz/PiRemote/releases/tag/v3.1.0): 3.1.1 only fixes the Windows installer.
 
 | File | Description |
 | --- | --- |
-| `PiRemote-Setup-3.1.0.exe` | Windows installer (per user, no admin) |
-| `PiRemote-3.1.0-both-sides.zip` | Everything: installer, both source bundles and this README |
+| `PiRemote-Setup-3.1.1.exe` | Windows installer (per user, no admin) |
+| `PiRemote-3.1.0-both-sides.zip` | Version 3.1.0: installer, both source bundles and README |
 | `pi-remote-windows-3.1.0.bundle` | Windows app source, frozen at v3.1.0 (bundle HEAD `d796c9f`) |
 | `pilink-pi-0d58e6a.bundle` | Pi-side source, frozen snapshot (bundle HEAD `0d58e6a`) |
 
@@ -113,7 +114,7 @@ Install the Pi side with `./install.sh` (add `--deps` to install missing package
 ```
 ec4425190d2cc33e20a809c5d13187ebd36d322d8826104b72889a784fa72aea  pi-remote-windows-3.1.0.bundle
 dbec73e1a0ad06c59f13d4f9a4b6141ac3a85601af9307b4e28ad8eda03963f1  pilink-pi-0d58e6a.bundle
-287d9e1d7074f42401874104dd9af89c14ea477c507e66aab96adcc4316fde9f  PiRemote-Setup-3.1.0.exe
+c0f50569a46894c8743274222afac2db309ef9b3d5e0305c28d03deba4fe8b5a  PiRemote-Setup-3.1.1.exe
 ```
 
 Check on Windows with `Get-FileHash <file>`. On Linux, use `sha256sum <file>`.
@@ -128,4 +129,4 @@ Found a bug or have an idea? [Open an issue](https://github.com/jizzzzz/PiRemote
 
 ---
 
-<div align="center"><sub>v3.1.0 · released 4 Dec 2026 · made by <a href="https://github.com/jizzzzz">@jizzzzz</a></sub></div>
+<div align="center"><sub>v3.1.1 · released 31 Dec 2026 · made by <a href="https://github.com/jizzzzz">@jizzzzz</a></sub></div>

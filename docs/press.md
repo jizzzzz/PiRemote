@@ -21,8 +21,8 @@ rather than its address, so no fixed IP is required.
 | Field | Value |
 | --- | --- |
 | Name | Pi Remote |
-| Version | 3.1.0 |
-| Released | 4 December 2026 |
+| Version | 3.1.1 |
+| Released | 31 December 2026 |
 | License | MIT |
 | PC side | Windows |
 | Pi side | Linux with `/dev/uinput` |
@@ -60,7 +60,7 @@ rather than its address, so no fixed IP is required.
 - [Repository](https://github.com/jizzzzz/PiRemote)
 - [Pi source](https://github.com/jizzzzz/pilink)
 - [Windows source](https://github.com/jizzzzz/pi-remote-windows)
-- [v3.1.0 release](https://github.com/jizzzzz/PiRemote/releases/tag/v3.1.0)
+- [v3.1.1 release](https://github.com/jizzzzz/PiRemote/releases/tag/v3.1.1)
 - [Comparison](comparison.md) — how Pi Remote compares with keyboard-sharing, remote-desktop and
   file-transfer tools
 
